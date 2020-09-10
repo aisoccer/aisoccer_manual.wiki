@@ -1,0 +1,68 @@
+[Previous Page - Section 2 - Rules (7/9)](AI-Soccer-Rules-P7)
+***
+
+## Section 2 - RULES
+### 10) Goal Kick
+
+A goal kick can happen after either [a deadlock in penalty area](AI-Soccer-Rules-P3#4-deadlock), [penalty area fouls](AI-Soccer-Rules-P4#5-fouls), or [a ball out](AI-Soccer-Rules-P4#6-ball-out). In the goal kick, one team gets the ball ownership and initiates the game by the owner team’s GK robot kicking the ball. Within a goal kick, **no robots except the ball owner team’s GK robot can move** until one of following happens:
+
+① The ball owner team’s GK robot kicks the ball.
+
+② 3 seconds have been passed without the ball touched by the robot.
+
+<p align="center"><img src="https://github.com/aisoccer/aisoccer_manual/blob/master/images/goalkick.png" width="800"></img><br><b>Goal Kick Formation (Ball Owner: Team A)</b></p>
+
+<table>
+  <tr>
+    <td align="center" colspan="5"><b>Goal Kick Formation Positions and Orientations</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center" colspan="2"><b>Team A<br>Ball Owner</b></td>
+    <td align="center" colspan="2"><b>Team B<br>Not Ball Owner</b></td>
+  </tr>
+  <tr>
+    <td align="center"><b>GK</b></td>
+    <td align="center">(-4.94, 0.0)</td>
+    <td align="center">0</td>
+    <td align="center">(4.94, 0.0)</td>
+    <td align="center">π</td>
+  </tr>
+  <tr>
+    <td align="center"><b>D1</b></td>
+    <td align="center">(-3.25, 0.585)</td>
+    <td align="center">0</td>
+    <td align="center">(0.65, -1.04)</td>
+    <td align="center">π</td>
+  </tr>
+  <tr>
+    <td align="center"><b>D2</b></td>
+    <td align="center">(-3.25, -0.585)</td>
+    <td align="center">0</td>
+    <td align="center">(0.65, 1.04)</td>
+    <td align="center">π</td>
+  </tr>
+  <tr>
+    <td align="center"><b>F1</b></td>
+    <td align="center">(-1.95, 1.04)</td>
+    <td align="center">0</td>
+    <td align="center">(-0.65, -0.585)</td>
+    <td align="center">π</td>
+  </tr>
+  <tr>
+    <td align="center"><b>F2</b></td>
+    <td align="center">(-1.95, -1.04)</td>
+    <td align="center">0</td>
+    <td align="center">(-0.65, 0.585)</td>
+    <td align="center">π</td>
+  </tr>
+  <tr>
+    <td align="center"><b>Soccer Ball</b></td>
+    <td align="center" colspan="4">(4.225, 0)</td>
+  <tr>
+</table>
+
+**In case when Team B is the ball owner, the positions and orientations will be rotated by π with two team’s roles swapped.**
+
+***
+[Next Page - Section 2 - Rules (9/9)](AI-Soccer-Rules-P9)

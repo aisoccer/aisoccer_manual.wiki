@@ -1,0 +1,89 @@
+[Previous Page - Section 2 - Rules (8/9)](AI-Soccer-Rules-P8)
+***
+
+## Section 2 - RULES
+### 11) Ball Relocation
+
+A ball relocation can happen after [a deadlock in other regions](AI-Soccer-Rules-P3#4-deadlock). In the ball relocation, there are four designated relocation positions. **The ball will be relocated to the relocation position closest to the current ball position. The robots are not relocated in the ball relocation.** After the ball relocation, the game resumes and all robots can move immediately.
+
+<table>
+  <tr>
+    <td align="center" colspan="4"><b>Ball Relocation Positions</b></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Position A</b></td>
+    <td align="center"><b>Position B</b></td>
+    <td align="center"><b>Position C</b></td>
+    <td align="center"><b>Position D</b></td>
+  </tr>
+  <tr>
+    <td align="center">(-1.95, 1.3)</td>
+    <td align="center">(-1.95, -1.3)</td>
+    <td align="center">(1.95, 1.3)</td>
+    <td align="center">(1.95, -1.3)</td>
+  </tr>
+</table>
+
+### 12) Robot Send Out
+
+Sometimes, a robot can fall down and cannot stand up by itself. If a robot falls down and cannot recover from the fall for **3 seconds**, the robot will be moved out of the soccer field (to [the ball out area](AI-Soccer-Rules-P1)) and stay inactive there for **5 seconds**. Also, in very rare cases the robot can accidently leave the soccer field. The robot leaving the soccer field is immediately moved to the ball out area and stay inactive there for 5 seconds.
+
+**After 5 seconds have passed, the robot will be moved back to the soccer field to the designated position and orientation.** In case another robot or the ball is blocking the return position, the robot will stay out of the field until the position becomes available.
+
+**Also, [the goal area foul by offense](AI-Soccer-Rules-P4#5-fouls) can send the goalkeeper robot out as a penalty.**
+
+<!-- <p align="center"><img src="https://github.com/aisoccer/aisoccer_manual/blob/master/images/default.png" width="800"></img><br><b>Robot Return Positions and Orientations</b></p> -->
+
+<table>
+  <tr>
+    <td align="center" colspan="5"><b>Robot Return Coordinates</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center" colspan="2"><b>Team A</td>
+    <td align="center" colspan="2"><b>Team B</td>
+  </tr>
+  <tr>
+    <td align="center"><b>GK</b></td>
+    <td align="center">(-4.94, 0.0)</td>
+    <td align="center">0</td>
+    <td align="center">(4.94, 0.0)</td>
+    <td align="center">π</td>
+  </tr>
+  <tr>
+    <td align="center"><b>D1</b></td>
+    <td align="center">(-2.925, 1.3)</td>
+    <td align="center">0</td>
+    <td align="center">(2.925, -1.3)</td>
+    <td align="center">π</td>
+  </tr>
+  <tr>
+    <td align="center"><b>D2</b></td>
+    <td align="center">(-2.925, -1.3)</td>
+    <td align="center">0</td>
+    <td align="center">(2.925, 1.3)</td>
+    <td align="center">π</td>
+  </tr>
+  <tr>
+    <td align="center"><b>F1</b></td>
+    <td align="center">(-2.145, 0.247)</td>
+    <td align="center">0</td>
+    <td align="center">(2.145, -0.247)</td>
+    <td align="center">π</td>
+  </tr>
+  <tr>
+    <td align="center"><b>F2</b></td>
+    <td align="center">(-2.145, -0.247)</td>
+    <td align="center">0</td>
+    <td align="center">(2.145, 0.247)</td>
+    <td align="center">π</td>
+  </tr>
+</table>
+
+### 13) Goalkeeper Relocation
+
+If a goalkeeper leaves its own team's [penalty area](AI-Soccer-Rules-P1) for more than 3 seconds, the goalkeeper is relocated back to the default position which is the same as the goalkeeper return position in [a robot send out](AI-Soccer-Rules-P9#12-robot-send-out) situation.
+
+
+***
+[Next Page - Section 3 - Development Guide](AI-Soccer-Development-Guide)

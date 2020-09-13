@@ -178,11 +178,11 @@ By changing the values of [26] and [27], you can adjust the ball-kicking speed a
 
 The gamer should note, for effectively designing kicks, that in our AI Soccer Stadium there is the presence of gravity and damping. The gravity works similarly to the earth gravity with an acceleration value of 9.81 m/s2. The damping coefficient works like detailed in the Webots documentation (https://cyberbotics.com/doc/reference/damping). A linear and angular damping equal to 0.2 are set. A damping value of 0.2 means that the speed of an object in the AI Soccer Stadium, e.g. the ball velocity, decreases by 20 percent every second.
 
-<p align="center"><img src="https://github.com/aisoccer/aisoccer_manual/blob/master/images/run_jump_kick.png" width="400"></img><br><b>Marker Construction</b></p>
+<p align="center"><img src="https://github.com/aisoccer/aisoccer_manual/blob/master/images/run_jump_kick.png" width="400"></img><br><b>Robot Soccer behaviors: run, jump, and kick</b></p>
 
 If you change the value of [28], robot F2 executes a jump movement as depicted in the second figure of Fig. 36. The jump speed can be given a value in the range from 0 to 10. The jump speed is evaluated differently from the AI Soccer Simulator if given to the GK or to the other robots (D1/D2/F1/F2). For D1/D2/F1/F2 a value of 0 means jumping with 0 m/s while a value of 10 means jumping with the maximum speed 1.5 m/s. To the GK, an integer value to choose the desired save movement should be chosen. The possible save movements are described in Figs. 37 and 38. Figure 37 shows the GK save movements without jumping. For example, if a value equal to 1 is sent to the AI Soccer Simulator, the GK will attempt a low save to the right part in respect to its current position. Figure 38 shows the GK save movements with jumping.
 
-<p align="center"><img src="https://github.com/aisoccer/aisoccer_manual/blob/master/images/GK_jump_combined.png" width="400"></img><br><b>Marker Construction</b></p>
+<p align="center"><img src="https://github.com/aisoccer/aisoccer_manual/blob/master/images/GK_jump_combined.png" width="400"></img><br><b>GK save movement behaviors</b></p>
 
 Once the control variables are requested, the simulator program keeps the same control variables until one of followings happens:
 

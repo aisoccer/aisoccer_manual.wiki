@@ -113,7 +113,7 @@ The first dictionary is ‘info’ dictionary that contains basic information ab
   </tr>
 </table>
 
-**3-2. Frame Dictionary ‘f’**
+**3-2. Frame Dictionary ‘frame’**
 
 The second dictionary is the ‘frame’ dictionary that contains each game frame’s information. **The information held in this dictionary are the values that change throughout the game such as the robot and ball coordinates. Therefore, a new ‘frame’ is introduced as the input data structure whenever ‘update()’ is called (i.e. frame[‘coordinates’][0][0][0] contains your team’s GK robot’s x-position).**
 
@@ -251,18 +251,28 @@ The second dictionary is the ‘frame’ dictionary that contains each game fram
   <tr>
     <td align="center"><b>[2]</b></td>
     <td>float</td>
+    <td>z-position of the robot in m</td>
+  </tr>
+  <tr>
+    <td align="center"><b>[3]</b></td>
+    <td>float</td>
     <td>Orientation of the robot in rad
 <br><b>※ The value is not necessarily in range [-π, π]. Check the actual value and convert it to the range you wish to use.</b></td>
   </tr>
   <tr>
-    <td align="center"><b>[3]</b></td>
-    <td>bool</td>
-    <td>Indicator for whether the robot can currently move or not. Some robots cannot move in special states such as <a href="https://github.com/aisoccer/aisoccer_manual/wiki/AI-Soccer-Rules-P5#7-kick-off">kick-off</a>, <a href="https://github.com/aisoccer/aisoccer_manual/wiki/AI-Soccer-Rules-P6#8-corner-kick">corner kick</a>, <a href="https://github.com/aisoccer/aisoccer_manual/wiki/AI-Soccer-Rules-P7#9-penalty-kick">penalty kick</a>, and <a href="https://github.com/aisoccer/aisoccer_manual/wiki/AI-Soccer-Rules-P8#10-goal-kick">goal kick</a>. Also, a robot cannot move when it is <a href="https://github.com/aisoccer/aisoccer_manual/wiki/AI-Soccer-Rules-P9#12-robot-send-out">sent out</a> from the field.</td>
-  </tr>
-  <tr>
     <td align="center"><b>[4]</b></td>
     <td>bool</td>
-    <td>Indicator for whether the robot touched the soccer ball within last time frame. This value is provided since it is hard to find whether the ball and the robot are in contact through coordinates or image.</td>
+    <td>ACTIVE: Indicator for whether the robot can currently move or not. Some robots cannot move in special states such as <a href="https://github.com/aisoccer/aisoccer_manual/wiki/AI-Soccer-Rules-P5#7-kick-off">kick-off</a>, <a href="https://github.com/aisoccer/aisoccer_manual/wiki/AI-Soccer-Rules-P6#8-corner-kick">corner kick</a>, <a href="https://github.com/aisoccer/aisoccer_manual/wiki/AI-Soccer-Rules-P7#9-penalty-kick">penalty kick</a>, and <a href="https://github.com/aisoccer/aisoccer_manual/wiki/AI-Soccer-Rules-P8#10-goal-kick">goal kick</a>. Also, a robot cannot move when it is <a href="https://github.com/aisoccer/aisoccer_manual/wiki/AI-Soccer-Rules-P9#12-robot-send-out">sent out</a> from the field.</td>
+  </tr>
+  <tr>
+    <td align="center"><b>[5]</b></td>
+    <td>bool</td>
+    <td>TOUCH: Indicator for whether the robot touched the soccer ball within last time frame. This value is provided since it is hard to find whether the ball and the robot are in contact through coordinates or image.</td>
+  </tr>
+  <tr>
+    <td align="center"><b>[6]</b></td>
+    <td>bool</td>
+    <td>BALL_POSSESSION: An indicator of whether the ball has entered a certain range in front of the robot during the last frame. You can use this indicator as a basis for kicking a ball.</td>
   </tr>
 </table>
 
@@ -284,6 +294,11 @@ The second dictionary is the ‘frame’ dictionary that contains each game fram
     <td align="center"><b>[1]</b></td>
     <td>float</td>
     <td>y-position of the soccer ball in m</td>
+  </tr>
+  <tr>
+    <td align="center"><b>[2]</b></td>
+    <td>float</td>
+    <td>z-position of the soccer ball in m</td>
   </tr>
 </table>
 

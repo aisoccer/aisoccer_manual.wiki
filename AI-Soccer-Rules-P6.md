@@ -6,9 +6,9 @@
 
 A corner kick can happen after either [a deadlock in corner area](AI-Soccer-Rules-P3#4-deadlock) or [a ball out](AI-Soccer-Rules-P9#12-robot-send-out). In the corner kick, one team gets the ball ownership and initiates the game by the owner team’s F2 robot kicking the ball. Within a corner kick, **no robots except the ball owner team’s F2 robot can move** until one of following happens:
 
-① The ball owner team’s F2 robot kicks the ball.
+① The ball owner team’s F2 robot kicks the ball (dribble mode for F2 robot is disabled for 3 seconds).
 
-② 3 seconds have been passed without the ball touched by the robot.
+② 3 seconds have been passed without the ball touched by the robot. 
 
 **Based on where the corner of interest is located and which team has the ball ownership, different corner kick formations are used.**
 

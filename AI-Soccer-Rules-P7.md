@@ -10,6 +10,8 @@ A penalty kick can happen after either [a deadlock in penalty area](AI-Soccer-Ru
 
 ② 3 seconds have been passed without the ball touched by the robot.
 
+If the F2 robot tries to push the ball towards the opponent goal instead of trying a shoot the game is restarted in a goal kick to the opponent team.
+
 <p align="center"><img src="https://github.com/aisoccer/aisoccer_manual/blob/master/images/penaltykick.png" width="800"></img><br><b>Penalty Kick Formation (Ball Owner: Team A)</b></p>
 
 <table>

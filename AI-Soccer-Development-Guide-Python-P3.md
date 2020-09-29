@@ -194,13 +194,18 @@ Once the control variables are requested, the simulator program keeps the same c
 
 To increase the control ability of the robots, a dribble mode is also defined. The dribble mode can be activated for one robot when he has the ball possession. When dribble mode is active and the robot has the ball possession, the ball moves with the robot in front of the robot. The dribble mode being active does not stop the opponent team from recovering the ball possession. The rules of the dribble mode are explained next.
 
-<p align="center"><img src="https://github.com/aisoccer/aisoccer_manual/blob/master/images/dribble-region.png" width="400"></img><br><b>GK save movement behaviors</b></p>
+<p align="center"><img src="https://github.com/aisoccer/aisoccer_manual/blob/master/images/dribble-region.png" width="400"></img><br><b>Dribble region</b></p>
 
 ①	Dribble mode can be activated when the ball is present in the dribble area in front of the robot. The dribble area is defined as a sector with central angle 90 degrees radius 20cm. The dribble area is illustrated in the next figure.
+
 ②	If the ball overlaps the dribbling area of another robot, the dribble mode is deactivated and both robots fight for the ball possession.
+
 ③	If you kick or jump during dribbling, dribble mode is deactivated.
+
 ④	If the robot falls down, dribble mode is deactivated.
+
 ⑤	Dribble mode is disabled in the goal area for all robots, including the goalkeeper. Dribble mode is disabled in the penalty area for all robots, excluding the goalkeeper.
+
 ⑥	**When dribbling, maximum speed of the wheels(or robot) is limited to 80% of max_linear_velocity shown in Table 1 in p54.**
 
 **OBS: Please note that you should infer if you are having a successful dribbling based on the BALL_POSSESSION flag and the current game state. The 'dribbling' flag is not sent directly to you in the frame dictionary.**
